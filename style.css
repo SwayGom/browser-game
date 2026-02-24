@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(180deg, #0f1225 0%, #161b36 65%, #22284a 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+    color: #f3f6ff;
+}
+
+.game-shell {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    width: min(100%, 1020px);
+}
+
+h1 {
+    letter-spacing: 1px;
+    font-size: clamp(24px, 4vw, 34px);
+}
+
+.launcher {
+    width: 100%;
+    background: rgba(18, 23, 47, 0.78);
+    border: 1px solid rgba(142, 172, 255, 0.45);
+    border-radius: 12px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.launcher-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    border: 0;
+    border-radius: 8px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-weight: 700;
+    background: #f6cf4f;
+    color: #161616;
+}
+
+button:hover {
+    filter: brightness(1.05);
+}
+
+.hud {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: rgba(10, 14, 31, 0.8);
+    border: 1px solid rgba(165, 187, 255, 0.35);
+    font-weight: 600;
+    font-size: clamp(12px, 2vw, 16px);
+    flex-wrap: wrap;
+}
+
+#game-canvas {
+    width: 100%;
+    height: auto;
+    max-height: 70vh;
+    border: 2px solid rgba(255, 255, 255, 0.35);
+    border-radius: 10px;
+    background: #0c1228;
+    image-rendering: pixelated;
+}
+
+.controls {
+    opacity: 0.95;
+    text-align: center;
+    font-size: clamp(12px, 2vw, 15px);
+}
+
+@media (max-width: 640px) {
+    .launcher {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .launcher-buttons {
+        width: 100%;
+        justify-content: center;
+    }
+}

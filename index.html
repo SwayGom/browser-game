@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browser Arcade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="game-shell">
+        <h1>Browser Arcade</h1>
+        <div class="launcher" id="launcher">
+            <p>Choose a game to start.</p>
+            <div class="launcher-buttons">
+                <button id="start-scroller">Side Scroller</button>
+                <button id="start-snake">Snake</button>
+                <button id="start-breakout">Breakout</button>
+            </div>
+        </div>
+        <div class="hud">
+            <span id="status">Status: Choose a game</span>
+            <span id="score">Score: 0</span>
+            <span id="extra">Mode: Menu</span>
+        </div>
+        <canvas id="game-canvas" width="960" height="540"></canvas>
+        <p class="controls" id="controls">Choose a game above, or press 1 for Side Scroller / 2 for Snake / 3 for Breakout.</p>
+    </main>
+    <script src="game.js"></script>
+</body>
+</html>
